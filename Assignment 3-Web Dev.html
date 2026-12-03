@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab Test</title>
+
+    <style>
+        
+        /*Q1: Profile Dashboard*/
+
+        .dashboard {
+            width: 80%;
+            min-height: 80vh;
+            background-color: lightgray;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .profile {
+            width: 25rem;
+            background-color: white;
+            margin: auto;
+            padding: 10px;
+        }
+
+        .profile img {
+            width: 30%;
+        }
+
+        .profile h2 {
+            font-size: 2rem;
+        }
+
+        .profile p {
+            font-size: 1em;
+        }
+
+        button {
+            padding: 0.8em 1.5em;
+        }
+
+
+        /*Q2: Flexbox*/
+
+        .flex {
+            display: flex;
+            flex-direction: column;
+            width: 80%;
+            gap: 10px;
+            background-color: white;
+            padding: 10px;
+        }
+
+        .header {
+            background-color: lightblue;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .middle {
+            display: flex;
+            gap: 10px;
+        }
+
+        .sidebar {
+            background-color: pink;
+            width: 25%;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .content1 {
+            background-color: lightgreen;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .content2 {
+            background-color: wheat;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .footer {
+            background-color: lavender;
+            padding: 20px;
+            text-align: center;
+        }
+
+
+        /*Q3: CSS Grid*/
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+            width: 80%;
+            background-color: white;
+            padding: 10px;
+        }
+
+        .grid-header {
+            grid-column: 1 / 4;
+            background-color: lightblue;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .grid-sidebar {
+            background-color: pink;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .main {
+            grid-column: 2 / 4;
+            background-color: lightgreen;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .box {
+            background-color: wheat;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .box2 {
+            background-color: lavender;
+        }
+
+        .box3 {
+            background-color: lightcyan;
+        }
+
+        .grid-footer {
+            grid-column: 1 / 4;
+            background-color: lightgray;
+            padding: 20px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>1. Profile Dashboard</h2>
+
+    <div class="dashboard">
+
+        <div class="profile">
+
+            <img src="Pic.jpeg" alt="Profile">
+
+            <h2>Rishi Mishra</h2>
+
+            <p>Content Creator & Web Developer</p>
+
+            <button>View Profile</button>
+
+        </div>
+
+    </div>
+
+
+    <h2>2. Flexbox Layout</h2>
+
+    <div class="flex">
+
+        <div class="header">Header</div>
+
+        <div class="middle">
+
+            <div class="sidebar">Sidebar</div>
+
+            <div class="content">
+
+                <div class="content1">Content 1</div>
+
+                <div class="content2">Content 2</div>
+
+            </div>
+
+        </div>
+
+        <div class="footer">Footer</div>
+
+    </div>
+
+
+    <h2>3. CSS Grid Layout</h2>
+
+    <div class="grid">
+
+        <div class="grid-header">Header</div>
+
+        <div class="grid-sidebar">Sidebar</div>
+
+        <div class="main">Main Content</div>
+
+        <div class="box">Box 1</div>
+
+        <div class="box box2">Box 2</div>
+
+        <div class="box box3">Box 3</div>
+
+        <div class="grid-footer">Footer</div>
+
+    </div>
+
+</body>
+</html>
